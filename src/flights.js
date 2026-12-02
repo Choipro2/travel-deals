@@ -131,7 +131,14 @@ export async function checkFlights() {
     for (const f of flights) {
       try {
         console.log(`✈️ ${f.name} 가격 확인 중...`);
-        const r = await checkOne(context, f);
+        let r;
+        try {
+          r = await checkOne(context, f);
+        } catch (first) {
+          console.log(`  한 번 더 시도해요 (${first.message.split("\n")[0]})`);
+          await new Promise((ok) => setTimeout(ok, 5000));
+          r = await checkOne(context, f);
+        }
         history.push({ checkedAt, name: f.name, ...r });
         console.log(`  최저 ${r.price.toLocaleString()}원 (${r.airline} ${r.departTime}) · 가격 수준 ${r.level || "-"}`);
       } catch (error) {
