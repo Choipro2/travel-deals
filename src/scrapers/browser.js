@@ -77,7 +77,8 @@ async function scrapeWithPlaywright(site, chromium) {
       }
 
       for (const anchor of anchors) {
-        const title = normalizeWhitespace([anchor.text, anchor.title, anchor.aria, anchor.alt].join(" "));
+        // '남은 시간 1일 5시간 59분'처럼 계속 바뀌는 글자는 빼야 같은 특가를 새 특가로 착각하지 않는다
+        const title = normalizeWhitespace([anchor.text, anchor.title, anchor.aria, anchor.alt].join(" ").replace(/남은 ?시간\s*(\d+\s*(일|시간|분|초)\s*)+/g, " ").replace(/\b\d{1,2}:\d{2}:\d{2}\b/g, " "));
         const href = anchor.href || parseOnclickUrl(anchor.onclick);
         const dealUrl = absoluteUrl(href, url);
         const score = scoreText(`${title} ${dealUrl} ${anchor.onclick}`, site.keywords || []);
