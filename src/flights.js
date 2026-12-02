@@ -103,7 +103,10 @@ async function checkOne(context, f) {
     await page.waitForTimeout(2500);
     const text = await page.evaluate(() => document.body.innerText);
     const { results, level } = parseFlightsText(text);
-    if (results.length === 0) throw new Error("가격을 찾지 못했어요 (구글 화면이 바뀌었거나 항공편이 없음)");
+    if (results.length === 0) {
+      console.log("  [화면 글자 일부]\n" + text.replace(/\n{2,}/g, "\n").slice(0, 2500));
+      throw new Error("가격을 찾지 못했어요 (구글 화면이 바뀌었거나 항공편이 없음)");
+    }
     const best = results.reduce((a, b) => (b.price < a.price ? b : a));
     return { price: best.price, airline: best.airline, departTime: best.depart, stops: best.stops, level, url, count: results.length };
   } finally {
