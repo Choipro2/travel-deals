@@ -1,0 +1,199 @@
+[
+  {
+    "id": "hanatour",
+    "name": "하나투어",
+    "urls": [
+      "https://www.hanatour.com/promotion"
+    ],
+    "keywords": [
+      "특가",
+      "땡처리",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택",
+      "쿠폰"
+    ],
+    "credentialEnv": [
+      "HANATOUR_ID",
+      "HANATOUR_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "modetour",
+    "name": "모두투어",
+    "urls": [
+      "https://www.modetour.com/event"
+    ],
+    "keywords": [
+      "특가",
+      "땡처리",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택",
+      "쿠폰"
+    ],
+    "credentialEnv": [
+      "MODETOUR_ID",
+      "MODETOUR_PASSWORD"
+    ],
+    "login": null,
+    "cardSelector": "div.cursor-pointer",
+    "cardPattern": "\\d{4}\\.\\d{2}\\.\\d{2}"
+  },
+  {
+    "id": "yellowballoon",
+    "name": "노랑풍선",
+    "urls": [
+      "https://pkg.ybtour.co.kr/promotion/promotion.yb"
+    ],
+    "keywords": [
+      "특가",
+      "땡처리",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택",
+      "쿠폰",
+      "promotiondetail",
+      "eventdetail"
+    ],
+    "credentialEnv": [
+      "YELLOWBALLOON_ID",
+      "YELLOWBALLOON_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "verygoodtour",
+    "name": "참좋은여행",
+    "urls": [
+      "https://www.verygoodtour.com/"
+    ],
+    "keywords": [
+      "특가",
+      "땡처리",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택",
+      "쿠폰",
+      "/event/eventcommonplan",
+      "새해맞이",
+      "선착순"
+    ],
+    "credentialEnv": [
+      "VERYGOODTOUR_ID",
+      "VERYGOODTOUR_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "myrealtrip",
+    "name": "마이리얼트립",
+    "urls": [
+      "https://www.myrealtrip.com/offers"
+    ],
+    "keywords": [
+      "특가",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "쿠폰",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택"
+    ],
+    "credentialEnv": [
+      "MYREALTRIP_ID",
+      "MYREALTRIP_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "yanolja",
+    "name": "야놀자",
+    "urls": [
+      "https://www.yanolja.com/event"
+    ],
+    "keywords": [
+      "특가",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "쿠폰",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택"
+    ],
+    "credentialEnv": [
+      "YANOLJA_ID",
+      "YANOLJA_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "yeogi",
+    "name": "여기어때",
+    "urls": [
+      "https://www.yeogi.com/event"
+    ],
+    "keywords": [
+      "특가",
+      "이벤트",
+      "마감임박",
+      "긴급",
+      "할인",
+      "쿠폰",
+      "타임세일",
+      "기획전",
+      "프로모션",
+      "혜택"
+    ],
+    "credentialEnv": [
+      "YEOGI_ID",
+      "YEOGI_PASSWORD"
+    ],
+    "login": null
+  },
+  {
+    "id": "vietjet",
+    "name": "비엣젯항공",
+    "urls": [
+      "http://vietjetairkorea.com/cscenter/notice.asp"
+    ],
+    "keywords": [
+      "특가",
+      "할인",
+      "프로모션",
+      "더블데이",
+      "세일",
+      "이벤트",
+      "쿠폰"
+    ],
+    "credentialEnv": [],
+    "login": null
+  }
+]

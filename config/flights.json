@@ -1,0 +1,20 @@
+{
+  "_설명": "지켜볼 항공권. 구글 항공권 최저가를 확인해서 현황 페이지 맨 위에 가격 추이로 보여줘요. GitHub에서 이 파일을 열고 연필(✏️) 버튼으로 고친 뒤 Commit 하면 다음 확인부터 적용돼요.",
+  "_공항코드": "부산 PUS, 인천 ICN, 하노이 HAN, 다낭 DAD, 나트랑 CXR, 호치민 SGN, 푸꾸옥 PQC, 방콕 BKK, 세부 CEB, 괌 GUM, 오사카 KIX, 후쿠오카 FUK, 도쿄 NRT, 삿포로 CTS, 상하이 PVG, 타이베이 TPE",
+  "_항공사코드": "비엣젯 VJ, 베트남항공 VN, 대한항공 KE, 아시아나 OZ, 에어부산 BX, 제주항공 7C, 진에어 LJ, 티웨이 TW. 비워두면 [] = 모든 항공사",
+  "_항목": "return을 지우면 편도. nonstop true = 직항만. targetPrice = 이 가격(원) 이하가 되면 🎯 표시, 0이면 사용 안 함. 지난 날짜는 자동으로 빠져요.",
+  "flights": [
+    {
+      "name": "하노이 남자여행",
+      "from": "PUS",
+      "to": "HAN",
+      "depart": "2027-01-07",
+      "return": "2027-01-10",
+      "adults": 1,
+      "children": 0,
+      "airlines": ["VJ"],
+      "nonstop": true,
+      "targetPrice": 0
+    }
+  ]
+}

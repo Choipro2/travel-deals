@@ -1,0 +1,15 @@
+{
+  "name": "travel-deals",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "여행사 특가 + 항공권 가격 추이를 확인해 현황 페이지(GitHub Pages)로 보여주는 프로그램 (GitHub Actions에서 자동 실행)",
+  "scripts": {
+    "once": "node src/run-once.js",
+    "dry-run": "node src/run-once.js --dry-run",
+    "flights": "node src/run-once.js --flights-only --dry-run"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}
