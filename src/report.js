@@ -26,8 +26,11 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 }
 
+// 서버(GitHub)에 한국어 날짜 형식이 없을 수 있어 직접 만든다: "12. 2. 오전 10:06"
 function kst(iso) {
-  return new Date(iso).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+  const d = new Date(new Date(iso).getTime() + 9 * 3600e3);
+  const h = d.getUTCHours();
+  return `${d.getUTCMonth() + 1}. ${d.getUTCDate()}. ${h < 12 ? "오전" : "오후"} ${String(h % 12 || 12).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
 }
 
 const AIRPORT = { PUS: "부산", ICN: "인천", HAN: "하노이", DAD: "다낭", CXR: "나트랑", SGN: "호치민", PQC: "푸꾸옥", BKK: "방콕", CEB: "세부", GUM: "괌", KIX: "오사카", FUK: "후쿠오카", NRT: "도쿄", CTS: "삿포로", OKA: "오키나와", PVG: "상하이", TPE: "타이베이" };
