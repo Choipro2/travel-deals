@@ -1,0 +1,70 @@
+{
+  "startedAt": "2026-12-05T16:38:57.186Z",
+  "finishedAt": "2026-12-05T16:40:42.944Z",
+  "dryRun": false,
+  "sent": false,
+  "sendError": null,
+  "kakaoOn": false,
+  "freshCount": 6,
+  "matchedCount": 1,
+  "excludedCount": 0,
+  "sites": [
+    {
+      "id": "hanatour",
+      "name": "하나투어",
+      "found": 8,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "modetour",
+      "name": "모두투어",
+      "found": 3,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "yellowballoon",
+      "name": "노랑풍선",
+      "found": 130,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "verygoodtour",
+      "name": "참좋은여행",
+      "found": 17,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "myrealtrip",
+      "name": "마이리얼트립",
+      "found": 21,
+      "fresh": 6,
+      "error": null
+    },
+    {
+      "id": "yanolja",
+      "name": "야놀자",
+      "found": 1,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "yeogi",
+      "name": "여기어때",
+      "found": 15,
+      "fresh": 0,
+      "error": null
+    },
+    {
+      "id": "vietjet",
+      "name": "비엣젯항공",
+      "found": 4,
+      "fresh": 0,
+      "error": null
+    }
+  ],
+  "flightErrors": []
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "checkedAt": "2026-09-29T07:15:00.000Z",
+  "name": "하노이 남자여행",
+  "price": 414963,
+  "airline": "비엣젯항공",
+  "departTime": "오후 2:30",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-02T01:05:00.000Z",
+  "name": "하노이 남자여행",
+  "price": 466008,
+  "airline": "비엣젯항공",
+  "departTime": "오전 8:10",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-02T01:06:54.092Z",
+  "name": "하노이 남자여행",
+  "price": 466008,
+  "airline": "비엣젯항공",
+  "departTime": "오전 8:10",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-02T01:11:21.177Z",
+  "name": "하노이 남자여행",
+  "price": 466008,
+  "airline": "비엣젯항공",
+  "departTime": "오전 8:10",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-03T01:12:17.511Z",
+  "name": "하노이 남자여행",
+  "price": 466008,
+  "airline": "비엣젯항공",
+  "departTime": "오전 8:10",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-04T16:30:34.581Z",
+  "name": "하노이 남자여행",
+  "price": 457205,
+  "airline": "비엣젯항공",
+  "departTime": "오후 2:30",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-05T04:48:38.020Z",
+  "name": "하노이 남자여행",
+  "price": 448402,
+  "airline": "비엣젯항공",
+  "departTime": "오후 2:30",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ },
+ {
+  "checkedAt": "2026-12-05T16:40:39.274Z",
+  "name": "하노이 남자여행",
+  "price": 498635,
+  "airline": "비엣젯항공",
+  "departTime": "오후 2:30",
+  "stops": "직항",
+  "level": "보통",
+  "url": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDcoADICVkpqBRIDUFVTcgUSA0hBThogEgoyMDI3LTAxLTEwKAAyAlZKagUSA0hBTnIFEgNQVVNCAQFIAZgBAQ%3D%3D&hl=ko&curr=KRW&gl=KR",
+  "count": 2
+ }
+]
